@@ -70,4 +70,4 @@ Logs e estado (lock de sessão, marcador de incidente) ficam em `~/r1-fight-data
 | `vendor/unitree_sdk2_python` | SDK Unitree (usado do fonte: o wheel não traz `crc_*.so`) |
 | `models/r1` | modelo MuJoCo do R1 (só simulação) |
 
-Ver `DEPENDENCIES.md`.
+Ver `FUNCIONAMENTO.md` (arquitetura, fases, comandos) e `DEPENDENCIES.md` (versões).
