@@ -5,6 +5,24 @@ para rodar em outro Ubuntu sem instalar nada além do Docker. Inclui também o m
 
 Origem: `~/r1-fight-gui` commit em `app/COMMIT`. SDK: `unitree_sdk2_python` @ `814556d`.
 
+## 0. Preparar o robô: painel jailbreak da Legion (habilitar `rt/lowcmd`)
+
+O R1 AIR/PRO vem com *secondary development* travado: sem isso o robô ignora o `rt/lowcmd` e a luta não funciona.
+O robô precisa já estar com o jailbreak (root via UniShell) e com o **Unitree Firmware Tools** da Legion instalado
+([legion1581/unitree_firmware_tools](https://github.com/legion1581/unitree_firmware_tools/tree/v2),
+guia: [wiki.robolegion.com/en/r1/sdk-unlock](https://wiki.robolegion.com/en/r1/sdk-unlock)).
+
+A cada vez que for usar (depois de ligar o robô):
+
+1. Com o cabo ligado (PC em `192.168.123.100/24`), abra no navegador o painel do robô: **http://192.168.123.161:8080**
+2. Entre com a senha **`robolegion`** (senha padrão do painel; pode ser trocada em *Settings*).
+3. Abra a página **Secondary Development** e clique no ícone de **recarregar** (refresh). Isso amostra os checks ao vivo
+   e habilita o `rt/lowcmd`. Confira que *Secondary development* está **on** e `rt/lowcmd on the wire` não aparece como *encrypted*.
+4. Só então rode `./run.sh dry` (deve mostrar `lowstate_samples` ≥ 50 e `preflight_problems: []`) e depois a GUI.
+
+Se o painel não abrir: `ping 192.168.123.161`; confira que o firmware tools está rodando no robô
+(`/unitree/dev/unitree_firmware_tools/start.sh`).
+
 ## 1. Gerar a imagem (máquina com o código)
 
 ```bash

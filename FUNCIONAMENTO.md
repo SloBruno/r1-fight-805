@@ -22,6 +22,11 @@
 - **`r1fight/session_fence.py`** — lock de sessão (um executor por vez) e marcador de incidente.
 - **`pack/`** — `config.yaml` (ganhos, limites, twist), `checkpoints/805_fight.onnx`, `aux/clip.onnx`, clips CSV.
 
+## Pré-requisito no robô
+
+`rt/lowcmd` só é aceito com *secondary development* ligado pelo painel jailbreak da Legion
+(http://192.168.123.161:8080, senha `robolegion`, página **Secondary Development** → **recarregar**). Ver README, passo 0.
+
 ## Ciclo de vida (fases do executor)
 
 | Passo na GUI | Fase | O que acontece |
