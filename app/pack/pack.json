@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "group": "mimic_punch",
+  "robot": "r1",
+  "family": "r1_fw",
+  "baseName": "mimic_punch/805_fight",
+  "config": "config.yaml",
+  "checkpoints": [
+    {
+      "id": "805_fight",
+      "file": "checkpoints/805_fight.onnx"
+    }
+  ],
+  "aux": {
+    "clip": "aux/clip.onnx"
+  },
+  "auxFiles": {
+    "vq_Take_007_skeleton_0_clip_115_150": "aux/vq_Take_007_skeleton_0_clip_115_150.csv",
+    "vq_Take_007_skeleton_0_clip_190_225": "aux/vq_Take_007_skeleton_0_clip_190_225.csv",
+    "vq_Take_007_skeleton_0_clip_230_270": "aux/vq_Take_007_skeleton_0_clip_230_270.csv",
+    "vq_Take_007_skeleton_0_clip_320_365": "aux/vq_Take_007_skeleton_0_clip_320_365.csv",
+    "vq_Take_018_skeleton_0_clip_210_330": "aux/vq_Take_018_skeleton_0_clip_210_330.csv",
+    "vq_Take_018_skeleton_0_clip_450_560": "aux/vq_Take_018_skeleton_0_clip_450_560.csv",
+    "vq_Take_018_skeleton_0_clip_565_675": "aux/vq_Take_018_skeleton_0_clip_565_675.csv",
+    "vq_Take_020_skeleton_0_clip_805_890": "aux/vq_Take_020_skeleton_0_clip_805_890.csv",
+    "vq_Take_026_skeleton_0_clip_466_570": "aux/vq_Take_026_skeleton_0_clip_466_570.csv",
+    "vq_Take_042_skeleton_0_clip_190_295": "aux/vq_Take_042_skeleton_0_clip_190_295.csv",
+    "vq_Take_061_skeleton_0_clip_10_100": "aux/vq_Take_061_skeleton_0_clip_10_100.csv",
+    "vq_Take_061_skeleton_0_clip_120_230": "aux/vq_Take_061_skeleton_0_clip_120_230.csv",
+    "vq_Take_067_skeleton_0_clip_20_120": "aux/vq_Take_067_skeleton_0_clip_20_120.csv",
+    "vq_Take_067_skeleton_0_clip_170_310": "aux/vq_Take_067_skeleton_0_clip_170_310.csv",
+    "vq_Take_035_skeleton_0_clip_270_320": "aux/vq_Take_035_skeleton_0_clip_270_320.csv",
+    "vq_Take_051_skeleton_0_clip_400_440": "aux/vq_Take_051_skeleton_0_clip_400_440.csv",
+    "vq_Take_051_skeleton_0_clip_500_540": "aux/vq_Take_051_skeleton_0_clip_500_540.csv",
+    "vq_Take_051_skeleton_0_clip_460_490": "aux/vq_Take_051_skeleton_0_clip_460_490.csv",
+    "vq_Take_057_skeleton_0_clip_140_280": "aux/vq_Take_057_skeleton_0_clip_140_280.csv",
+    "vq_Take_090_skeleton_0_clip_125_205": "aux/vq_Take_090_skeleton_0_clip_125_205.csv",
+    "vq_Take_093_skeleton_0_clip_110_190": "aux/vq_Take_093_skeleton_0_clip_110_190.csv",
+    "vq_Take_094_skeleton_0_clip_175_340": "aux/vq_Take_094_skeleton_0_clip_175_340.csv",
+    "vq_Take_007_skeleton_0_clip_0_100": "aux/vq_Take_007_skeleton_0_clip_0_100.csv",
+    "default": "aux/default.csv"
+  }
+}
